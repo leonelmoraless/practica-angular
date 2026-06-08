@@ -1,0 +1,24 @@
+<div class="login-principal">
+    <div class="login-card">
+
+        <h2>Iniciar Sesión</h2>
+
+        <div class="card flex flex-wrap justify-center items-end gap-4">
+            <p-floatlabel variant="in">
+                <input pInputText id="in_label" [(ngModel)]="username" autocomplete="off" />
+                <label for="in_label">Usuario</label>
+            </p-floatlabel>
+        </div>
+
+        <div class="card flex justify-center">
+            <p-floatLabel variant="in">
+                <p-password inputId="password" [(ngModel)]="password" [toggleMask]="true" [feedback]="true"
+                    autocomplete="off" />
+                <label for="password">Contraseña</label>
+            </p-floatLabel>
+        </div>
+        <p-button label="Entrar"></p-button>
+
+    </div>
+</div>
+

@@ -1,0 +1,35 @@
+
+.login-card {
+  border-radius: 12px;
+  padding: 30px;
+  padding-right: 50px;
+  border: 1px solid black; 
+  max-width: 400px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.login-principal {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  min-height: 100vh;    
+}
+
+h2 {
+  text-align: center;
+}
+
+.login-principal ::ng-deep .p-button {
+  display: block;
+  margin: 75px auto 0;
+}
+// ::ng-deep .p-button {
+//   display: block;
+//   margin: 75px auto 0;
+  
+// }
+
+p-floatLabel {
+  margin: 20px auto;
+  width: 200px;
+}
