@@ -1,16 +1,11 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { HomeContent } from './home-content/home-content';
-import { User } from './user/user';
-import { Login } from './login/login';
-
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, HomeContent, User, Login],
+  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App {
-  protected readonly title = signal('practica-angular');
-}
+export class App {}
+

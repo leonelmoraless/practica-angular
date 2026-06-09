@@ -1,0 +1,105 @@
+<div class="translator-wrapper">
+
+  <!-- SUBTITLE BAR -->
+  <div class="translator-subheader">
+    <span class="header-subtitle">
+      Detección automática: {{ sourceLang.name }} → {{ targetLang.name }}
+    </span>
+    <p-button
+      label="Cerrar sesión"
+      icon="pi pi-sign-out"
+      severity="secondary"
+      [outlined]="true"
+      size="small"
+      (onClick)="cerrarSesion()"
+      styleClass="logout-btn"
+    />
+  </div>
+
+  <!-- LANGUAGE SELECTOR -->
+  <div class="language-bar">
+    <p-select
+      [options]="languages"
+      [(ngModel)]="sourceLang"
+      optionLabel="name"
+      placeholder="Idioma de entrada"
+      styleClass="lang-select"
+    />
+    <p-button
+      icon="pi pi-arrow-right-arrow-left"
+      [rounded]="true"
+      severity="secondary"
+      [outlined]="true"
+      size="small"
+      pTooltip="Intercambiar idiomas"
+    />
+    <p-select
+      [options]="languages"
+      [(ngModel)]="targetLang"
+      optionLabel="name"
+      placeholder="Idioma de salida"
+      styleClass="lang-select"
+    />
+  </div>
+
+  <!-- MIC BUTTON -->
+  <div class="mic-section">
+    <p-button
+      icon="pi pi-microphone"
+      [rounded]="true"
+      severity="primary"
+      size="large"
+      styleClass="mic-btn"
+    />
+    <p class="mic-label">Toca para hablar</p>
+  </div>
+
+  <!-- TEXT PANELS -->
+  <div class="panels-row">
+
+    <!-- INPUT PANEL -->
+    <p-card styleClass="translator-card">
+      <ng-template #header>
+        <div class="card-header">
+          <span class="card-title">Entrada</span>
+          <p-tag
+            [value]="inputStatusLabel"
+            [severity]="inputStatusSeverity"
+          />
+        </div>
+      </ng-template>
+      <p class="transcript-text placeholder">
+        Esperando entrada de voz...
+      </p>
+    </p-card>
+
+    <!-- ARROW -->
+    <div class="arrow-divider">
+      <p-button icon="pi pi-arrow-right" [rounded]="true" severity="primary" [disabled]="true" />
+    </div>
+
+    <!-- OUTPUT PANEL -->
+    <p-card styleClass="translator-card">
+      <ng-template #header>
+        <div class="card-header">
+          <span class="card-title">Traducción</span>
+          <p-tag
+            [value]="translationStatusLabel"
+            [severity]="translationStatusSeverity"
+          />
+        </div>
+      </ng-template>
+      <p class="transcript-text translation placeholder">
+        La traducción se generará aquí...
+      </p>
+    </p-card>
+
+  </div>
+
+  <!-- RATING SECTION -->
+  <div class="rating-section">
+    <p class="rating-label">Califica la aplicación:</p>
+    <p-rating [(ngModel)]="ratingValue" />
+  </div>
+
+</div>
