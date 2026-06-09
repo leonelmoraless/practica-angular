@@ -5,15 +5,26 @@
     <span class="header-subtitle">
       Detección automática: {{ sourceLang.name }} → {{ targetLang.name }}
     </span>
-    <p-button
-      label="Cerrar sesión"
-      icon="pi pi-sign-out"
-      severity="secondary"
-      [outlined]="true"
-      size="small"
-      (onClick)="cerrarSesion()"
-      styleClass="logout-btn"
-    />
+    <div class="header-buttons">
+      <p-button
+        label="Ver Planes"
+        icon="pi pi-crown"
+        severity="info"
+        [outlined]="true"
+        size="small"
+        (onClick)="verPlanes()"
+        styleClass="plans-btn"
+      />
+      <p-button
+        label="Cerrar sesión"
+        icon="pi pi-sign-out"
+        severity="secondary"
+        [outlined]="true"
+        size="small"
+        (onClick)="cerrarSesion()"
+        styleClass="logout-btn"
+      />
+    </div>
   </div>
 
   <!-- LANGUAGE SELECTOR -->

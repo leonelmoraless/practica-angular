@@ -31,6 +31,10 @@ export class VoiceTranslator {
     this.router.navigate(['/login']);
   }
 
+  verPlanes(): void {
+    this.router.navigate(['/planes']);
+  }
+
   languages: Language[] = [
     { name: 'Español', code: 'es-MX' },
     { name: 'Inglés', code: 'en-US' },

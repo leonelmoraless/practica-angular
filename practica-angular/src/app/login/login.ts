@@ -22,5 +22,13 @@ export class Login {
   entrar(): void {
     this.router.navigate(['/translator']);
   }
-}
 
+  irARegistro(): void {
+    this.router.navigate(['/register']);
+  }
+
+  irACambiarContrasena(): void {
+    this.router.navigate(['/cambiar-contrasena']);
+  }
+
+}

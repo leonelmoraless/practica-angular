@@ -72,4 +72,17 @@
 ::ng-deep .login-btn.p-button {
   width: 100%;
   justify-content: center;
-}
+}
+
+/* Links */
+.login-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+  text-align: center;
+
+  p-button {
+    justify-content: center;
+  }
+}
